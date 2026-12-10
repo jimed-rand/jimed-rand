@@ -5,7 +5,7 @@ Good to see you! I'm James "Jim" Ed Randson. I'm now a part-time software develo
 
 ## I am being part of
 
-![openSUSE](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/OpenSUSE_Logo.svg/500px-OpenSUSE_Logo.svg.png)
+![openSUSE](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/OpenSUSE_Logo.svg/960px-OpenSUSE_Logo.svg.png)
 *Release Enginnering team member, Marketing team member, and project member at openSUSE*
 
 ![BlankOn Linux](https://irgsh.blankonlinux.id/assets/logo.png)
