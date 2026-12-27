@@ -1,7 +1,7 @@
 # ![Jim Header](https://fedimedia.waltuh.cyou/media/e7801a671582d9b9b6086b13a0a297abce2c302093cb47df2d7443aa9542ed50.png)
 
 ### Glad to see you here!  
-Good to see you! I'm James "Jim" Ed Randson. I'm now a part-time software developer and package maintainer at [OBS](https://build.opensuse.org/users/jimed-rand). In the past, I was a web developer, and I currently study at [Indonesia Open University](https://ut.ac.id), where I'm enrolled in the undergraduate Information Systems Study Program. I am also members of openSUSE Project that contribute on Release Team, Marketing Team, and others such as translations, maintaining packages, and others. I am using openSUSE again both for work and personal. And, I am currently interested in maintaining KDE Plasma variant of [BlankOn Linux](https://blankonlinux.id). 
+Good to see you! I'm James "Jim" Ed Randson. I'm now a full-time software developer at @jimedranddotorg. In the past, I was a web developer, and I currently study at [Indonesia Open University](https://ut.ac.id), where I'm enrolled in the undergraduate Information Systems Study Program. I am also members of openSUSE Project that contribute on Release Team, Marketing Team, and others such as translations, maintaining packages, and others. I am using openSUSE again both for work and personal. And, I am currently interested in maintaining KDE Plasma variant of [BlankOn Linux](https://blankonlinux.id). 
 
 ## I am being part of
 
@@ -16,6 +16,26 @@ Go, Shell/Bash, Java, C++, Vue.js (JavaScript), and others — depending on the 
 
 ## Contact me
 I am listed so much contact information on [my biography pages at openSUSE Wiki](https://en.opensuse.org/User:Jimed-rand), so feel free to contact me in many ways. But, do not contact me on the contact list that marked `not priority` or `abandoned` because I cannot response to your message, be better to reach me at The Fediverse (ActivityPub) or emails are appreciated.
+
+## `touch` me at The Fediverse (For fast response, you need to be on The Fediverse first)
+
+## Most used
+
+![Followers at GNU/Weeb Social](https://fedi-badge.minhee.org/@jimedrand@social.gnuweeb.org/followers.svg)
+![Following at GNU/Weeb Social](https://fedi-badge.minhee.org/@jimedrand@social.gnuweeb.org/following.svg)
+![Followers at waltuhNet](https://fedi-badge.minhee.org/@jimedrand@fedinet.waltuh.cyou/followers.svg)
+![Following at waltuhNet](https://fedi-badge.minhee.org/@jimedrand@fedinet.waltuh.cyou/following.svg)
+![Followers at Chara Social](https://fedi-badge.minhee.org/@jimedrand@chara.social/followers.svg)
+![Following at Chara Social](https://fedi-badge.minhee.org/@jimedrand@chara.social/following.svg)
+
+## Backup/least used
+
+![Followers at Vivaldi Social](https://fedi-badge.minhee.org/@jimedrand@social.vivaldi.net/followers.svg)
+![Following at Vivaldi Social](https://fedi-badge.minhee.org/@jimedrand@social.vivaldi.net/following.svg)
+![Followers at linux.pizza](https://fedi-badge.minhee.org/@jimedrand@social.linux.pizza/followers.svg)
+![Following at linux.pizza](https://fedi-badge.minhee.org/@jimedrand@social.linux.pizza/following.svg)
+![Followers at Flipboard Social](https://fedi-badge.minhee.org/@jimedrand@flipboard.social/followers.svg)
+![Following at Flipboard Social](https://fedi-badge.minhee.org/@jimedrand@flipboard.social/following.svg)
 
 ## My visitor stats  
 ![Profile views counter](https://komarev.com/ghpvc/?username=jimed-rand&&style=flat-square)
