@@ -19,7 +19,7 @@ I am listed so much contact information on [my biography pages at openSUSE Wiki]
 
 ## `touch` me at The Fediverse (For fast response, you need to be on The Fediverse first)
 
-If you need to contact me immediately and you're on The Fediverse, go ahead send me an DM below (use the **Most used** to get fastest responds). I did not accept DM-ing on _Instashit_ (Instagram) and Elon's Twitter (X).
+If you need to contact me immediately and you're on The Fediverse, go ahead send me an DM below (use the **Most used** to get fastest responds). I did not accept DM-ing on _Instashit_ (Instagram) and Elon's Twitter (X) (except for my closest friend or mutuals).
 
 ## Most used
 
