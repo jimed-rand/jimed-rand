@@ -25,19 +25,29 @@ If you need to contact me immediately and you're on The Fediverse, go ahead send
 
 ![Followers at GNU/Weeb Social](https://fedi-badge.minhee.org/@jimedrand@social.gnuweeb.org/followers.svg)
 ![Following at GNU/Weeb Social](https://fedi-badge.minhee.org/@jimedrand@social.gnuweeb.org/following.svg)
+[See me on Mastodon under GNU/Weeb](https://social.gnuweeb.org/@jimedrand)
+
 ![Followers at waltuhNet](https://fedi-badge.minhee.org/@jimedrand@fedinet.waltuh.cyou/followers.svg)
 ![Following at waltuhNet](https://fedi-badge.minhee.org/@jimedrand@fedinet.waltuh.cyou/following.svg)
+[See me on Akkoma under waltuhNet](https://fedinet.waltuh.cyou/users/jimedrand)
+
 ![Followers at Chara Social](https://fedi-badge.minhee.org/@jimedrand@chara.social/followers.svg)
 ![Following at Chara Social](https://fedi-badge.minhee.org/@jimedrand@chara.social/following.svg)
+[See me on Chara Social (VTuber only)](https://chara.social/@jimedrand)
 
 ## Backup/least used
 
 ![Followers at Vivaldi Social](https://fedi-badge.minhee.org/@jimedrand@social.vivaldi.net/followers.svg)
 ![Following at Vivaldi Social](https://fedi-badge.minhee.org/@jimedrand@social.vivaldi.net/following.svg)
+[See me on Mastodon under Vivaldi Social](https://social.vivaldi.net/@jimedrand)
+
 ![Followers at linux.pizza](https://fedi-badge.minhee.org/@jimedrand@social.linux.pizza/followers.svg)
 ![Following at linux.pizza](https://fedi-badge.minhee.org/@jimedrand@social.linux.pizza/following.svg)
+[See me on Mastodon under linux.pizza](https://social.linux.pizza/@jimedrand)
+
 ![Followers at Flipboard Social](https://fedi-badge.minhee.org/@jimedrand@flipboard.social/followers.svg)
 ![Following at Flipboard Social](https://fedi-badge.minhee.org/@jimedrand@flipboard.social/following.svg)
+[See me on Mastodon under Flipboard Social (Journalists only)](https://flipboard.social/@jimedrand)
 
 ## My visitor stats  
 ![Profile views counter](https://komarev.com/ghpvc/?username=jimed-rand&&style=flat-square)
