@@ -6,10 +6,24 @@ Good to see you! I'm James "Jim" Ed Randson. I'm now a full-time software develo
 ## I am being part of
 
 ![openSUSE](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/OpenSUSE_Logo.svg/960px-OpenSUSE_Logo.svg.png)
-*Release Enginnering team member, Marketing team member, and project member at openSUSE*
+
+*Release Engineering team member, Marketing team member, Translation Contributor for Sundanese and Javanese, and project member at openSUSE*
 
 ![BlankOn Linux](https://irgsh.blankonlinux.id/assets/logo.png)
+
 *KDE Plasma desktop variant maintainer for BlankOn Linux*
+
+![Chara Social](https://chara.social/static/images/logo_header.png)
+
+*Authors, feditizen, and roleplayer at Chara Social*
+
+![waltuhNet](https://fedimedia.waltuh.cyou/proxy/preview/vwVXIlvivYRe_hRFVaJxyBPhMD0/aHR0cHM6Ly9mZWRpbWVkaWEud2FsdHVoLmN5b3UvbWVkaWEvM2Y1MDg3ODc5OTgwZWM0OWI3NmE0NmNiM2JlNmU4M2I0NmMyODg5Y2M1ZGNlNzMyOGZjYjYzN2E1YWVkNDdlYi5wbmc/3f5087879980ec49b76a46cb3be6e83b46c2889cc5dce7328fcb637a5aed47eb.png)
+
+*Proud Feditizen at waltuhNet (hosted by Yonle)*
+
+![jimedrand.org](https://fedimedia.waltuh.cyou/media/cf7f1684bd9bfe58f7237f8fdcf47d316cff32dbfb1d67fee8aea37e11c6081c.svg)
+
+*Founder, and Full-time Software Developer at my small organisations (jimedrand.org)*
 
 ## Languages I work with
 Go, Shell/Bash, Java, C++, Vue.js (JavaScript), and others — depending on the project I'm currently building.
@@ -32,6 +46,11 @@ If you need to contact me immediately and you're on The Fediverse, go ahead send
 ![Following at waltuhNet](https://fedi-badge.minhee.org/@jimedrand@fedinet.waltuh.cyou/following.svg)
 
 [See me on Akkoma under waltuhNet](https://fedinet.waltuh.cyou/users/jimedrand)
+
+![Followers at FEDisroot](https://fedi-badge.minhee.org/@jimedrand@fe.disroot.org/followers.svg)
+![Following at FEDisroot](https://fedi-badge.minhee.org/@jimedrand@fe.disroot.org/following.svg)
+
+[See me on Akkoma under FEDisroot](https://fe.disroot.org/users/jimedrand)
 
 ![Followers at Chara Social](https://fedi-badge.minhee.org/@jimedrand@chara.social/followers.svg)
 ![Following at Chara Social](https://fedi-badge.minhee.org/@jimedrand@chara.social/following.svg)
