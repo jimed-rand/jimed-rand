@@ -1,7 +1,7 @@
 # ![Jim Header](https://fedimedia.waltuh.cyou/media/e7801a671582d9b9b6086b13a0a297abce2c302093cb47df2d7443aa9542ed50.png)
 
 ### Glad to see you here!  
-Good to see you! I'm James "Jim" Ed Randson. I'm now a full-time software developer at @jimedranddotorg. In the past, I was a web developer, and I currently study at [Indonesia Open University](https://ut.ac.id), where I'm enrolled in the undergraduate Information Systems Study Program. I am also members of openSUSE Project that contribute on Release Team, Marketing Team, and others such as translations, maintaining packages, and others. I am using openSUSE again both for work and personal. And, I am currently interested in maintaining KDE Plasma variant of [BlankOn Linux](https://blankonlinux.id). 
+Good to see you! I'm James "Jim" Ed Randson. I'm now a full-time software developer at [@jimedranddotorg](https://github.com/jimedranddotorg). In the past, I was a web developer, and I currently study at [Indonesia Open University](https://ut.ac.id), where I'm enrolled in the undergraduate Information Systems Study Program. I am also members of openSUSE Project that contribute on Release Team, Marketing Team, and others such as translations, maintaining packages, and others. I am using openSUSE again both for work and personal. And, I am currently interested in maintaining KDE Plasma variant of [BlankOn Linux](https://blankonlinux.id). 
 
 ## I am being part of
 
